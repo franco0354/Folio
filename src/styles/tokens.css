@@ -1,0 +1,127 @@
+/*
+ * Folio Design Tokens
+ * Personality: Quiet paper notebook — warm archival paper, crisp 1px hairlines,
+ * terracotta ink accent, editorial serif headings paired with clean grotesque UI.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Core Palette — Light (Warm Archival Paper) */
+  --bg: #f8f6f1;
+  --surface: #f1eee7;
+  --surface-elevated: #fdfcfa;
+  --border: #e3ddd2;
+  --border-strong: #877f73;
+  --text: #1d1b18;
+  --text-muted: #615b52;
+  --accent: #b54322;
+  --accent-hover: #9c371a;
+  --accent-subtle: rgba(181, 67, 34, 0.1);
+  --accent-ink: #fdfcfa;
+  --danger: #b42318;
+  --danger-subtle: rgba(180, 35, 24, 0.09);
+  --success: #236b48;
+  --success-subtle: rgba(35, 107, 72, 0.1);
+
+  /* Quiet surface states */
+  --row-hover: rgba(29, 27, 24, 0.035);
+  --row-selected: rgba(181, 67, 34, 0.065);
+  --scrim: rgba(24, 22, 19, 0.32);
+  --shadow-float: 0 8px 24px rgba(29, 27, 24, 0.1), 0 1px 2px rgba(29, 27, 24, 0.06);
+
+  /* Typography */
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-sans: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Type Scale: 12 / 14 / 16 / 20 / 28 */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.75rem;
+
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+  --tracking-heading: -0.025em;
+  --tracking-mono: -0.01em;
+
+  /* 4px Base Grid */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Radius System (strictly two values) */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+
+  /* Layout */
+  --sidebar-width: 240px;
+  --list-max-width: 680px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --duration-fast: 120ms;
+  --duration-base: 160ms;
+  --duration-slow: 200ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    /* Core Palette — Dark (Warm Charcoal Stock, not inverted light) */
+    --bg: #171614;
+    --surface: #1e1c19;
+    --surface-elevated: #26231f;
+    --border: #2f2b26;
+    --border-strong: #857c70;
+    --text: #ece8df;
+    --text-muted: #a39b8f;
+    --accent: #e07450;
+    --accent-hover: #eb8563;
+    --accent-subtle: rgba(224, 116, 80, 0.14);
+    --accent-ink: #171614;
+    --danger: #f07167;
+    --danger-subtle: rgba(240, 113, 103, 0.14);
+    --success: #56b485;
+    --success-subtle: rgba(86, 180, 133, 0.14);
+
+    --row-hover: rgba(236, 232, 223, 0.04);
+    --row-selected: rgba(224, 116, 80, 0.1);
+    --scrim: rgba(10, 9, 8, 0.62);
+    --shadow-float: 0 12px 32px rgba(0, 0, 0, 0.45), 0 1px 2px rgba(0, 0, 0, 0.3);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #171614;
+  --surface: #1e1c19;
+  --surface-elevated: #26231f;
+  --border: #2f2b26;
+  --border-strong: #857c70;
+  --text: #ece8df;
+  --text-muted: #a39b8f;
+  --accent: #e07450;
+  --accent-hover: #eb8563;
+  --accent-subtle: rgba(224, 116, 80, 0.14);
+  --accent-ink: #171614;
+  --danger: #f07167;
+  --danger-subtle: rgba(240, 113, 103, 0.14);
+  --success: #56b485;
+  --success-subtle: rgba(86, 180, 133, 0.14);
+
+  --row-hover: rgba(236, 232, 223, 0.04);
+  --row-selected: rgba(224, 116, 80, 0.1);
+  --scrim: rgba(10, 9, 8, 0.62);
+  --shadow-float: 0 12px 32px rgba(0, 0, 0, 0.45), 0 1px 2px rgba(0, 0, 0, 0.3);
+}
